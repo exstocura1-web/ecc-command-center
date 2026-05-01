@@ -20,6 +20,14 @@ A lightweight, production-grade automation layer for AEC/project management. Cur
 - **OpenAI + Anthropic** (LLM layer)
 - **OpenClaw** (planned 24/7 multi-channel agent)
 
+## SmartPM MCP Tooling
+
+This workspace now includes a production-oriented SmartPM MCP server for OpenClaw agents:
+
+- `tools/smartpm-mcp/` - MCP server, example client, and usage docs.
+- `skills/smartpm-stress-tester/` - OpenClaw skill that can route SmartPM reads through MCP with `SMARTPM_USE_MCP=true`.
+- `openclaw.json` - registers the `smartpm` MCP server for agents.
+
 ## What I Need Feedback On (Peer Review Request)
 I'm looking for honest, technical feedback from experienced automation / agent builders. Specifically:
 
