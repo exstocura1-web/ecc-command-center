@@ -1,0 +1,24 @@
+{
+  "$schema": "https://openclaw.dev/schemas/openclaw.schema.json",
+  "name": "ecc-command-center",
+  "version": "0.1.0",
+  "description": "ECC Command Center SmartPM automation workspace.",
+  "mcpServers": {
+    "smartpm": {
+      "command": "node",
+      "args": ["tools/smartpm-mcp/smartpm-mcp-server.mjs"],
+      "env": {
+        "SMARTPM_API_KEY": "${SMARTPM_API_KEY}",
+        "SMARTPM_COMPANY_ID": "${SMARTPM_COMPANY_ID}",
+        "SMARTPM_BASE_URL": "${SMARTPM_BASE_URL}"
+      }
+    }
+  },
+  "skills": {
+    "smartpm-stress-tester": {
+      "path": "skills/smartpm-stress-tester",
+      "description": "Stress-test SmartPM portfolio, project health, schedule, baseline, and risk reads.",
+      "mcpServers": ["smartpm"]
+    }
+  }
+}
